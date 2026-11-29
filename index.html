@@ -1,54 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#4A148C">
-<meta name="description" content="Browse the Jain Shwetambar Terapanth Spiritual Collection, with narration scripts and curated videos for ten sections.">
-<title>Jainism — Terapanth Spiritual Collection</title>
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="collection-layout.css">
-<link rel="stylesheet" href="section-pages.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jainism Terapanth Spiritual Collection — Script</title>
+<style>
+:root{--ink:#1c2541;--ink-soft:#4a5473;--paper:#f6f8fb;--card:#ffffff;--saffron:#e09a0e;--maroon:#8c1c13;--line:#d9dfea;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--ink:#eef1f8;--ink-soft:#aab3cc;--paper:#12182b;--card:#1b2340;--saffron:#f2b441;--maroon:#ff9a8f;--line:#2e3858;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-padding-top:4rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif}
+a{color:var(--ink);text-decoration-color:var(--saffron);text-underline-offset:3px}
+a:hover{color:var(--saffron)}
+a:focus-visible{outline:3px solid var(--saffron);outline-offset:3px;border-radius:3px}
+header.top{position:sticky;top:0;background:var(--card);border-bottom:3px solid var(--saffron);z-index:5}
+header.top nav{max-width:60rem;margin:0 auto;padding:.7rem 1.25rem;display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.95rem}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 3rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .75rem}
+h1{font-size:clamp(2rem,6vw,3rem)}
+h2{font-size:1.6rem;margin-top:2.5rem}
+.meta{color:var(--ink-soft);margin:0 0 2rem}
+.quote{border-left:4px solid var(--maroon);padding:.25rem 0 .25rem 1rem;margin:1.5rem 0;font-family:Georgia,serif;font-style:italic;font-size:1.15rem}
+.index{list-style:none;padding:0;margin:1rem 0;border-top:1px solid var(--line)}
+.index li{border-bottom:1px solid var(--line)}
+.index a{display:flex;justify-content:space-between;gap:1rem;padding:.85rem .25rem;text-decoration:none}
+.index a:hover{background:var(--card)}
+.index .count{color:var(--ink-soft);white-space:nowrap;font-size:.95rem}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);flex-wrap:wrap}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:.6rem 1.1rem;border-radius:6px;text-decoration:none}
+.btn:hover{background:var(--saffron);color:#1c2541}
+.closing{text-align:center;padding-top:4rem}
+.closing .big{font-family:Georgia,serif;font-size:clamp(1.6rem,5vw,2.4rem);margin:2rem 0}
+footer{max-width:46rem;margin:0 auto;padding:0 1.25rem 3rem;color:var(--ink-soft);font-size:.9rem}
+</style>
 </head>
 <body>
-<header class="hero">
-  <div class="hero-symbol" aria-hidden="true">🕉</div>
-  <p class="eyebrow">Jain Shwetambar Terapanth</p>
-  <h1>Jainism — Terapanth Spiritual Collection</h1>
-  <p class="hero-copy">A lovingly curated digital home for the wisdom of Jain Shwetambar Terapanth — from Acharya Bhikshu to Acharya Mahashraman.</p>
-  <div class="pill">10 Sections · 148+ videos · Ahimsa · Anekantvad · Aparigraha</div>
-  <a class="hero-cta" href="#opening-script">Read the opening script <span>↓</span></a>
-</header>
-<nav class="topnav" aria-label="Main navigation">
-  <a class="brand" href="index.html"><span>🕉</span> Terapanth</a>
-  <button class="menu" aria-expanded="false" aria-controls="navlinks" aria-label="Toggle navigation">☰</button>
-  <div class="navlinks" id="navlinks"><a href="#section-scripts">Section scripts</a><a href="jainism-terapanth-collection.html">Full collection</a></div>
-</nav>
+<header class="top"><nav aria-label="Main">
+<a href="index.html">Home</a><a href="closing.html">Closing</a>
+</nav></header>
 <main>
-<section class="welcome script-home" id="opening-script">
-  <p class="kicker">Opening narration</p>
-  <h2>Welcome, seeker</h2>
-  <p class="invocation"><em>“મંગલમ ભગવતા વિરાજમાનં… Mangalam Bhagwan veero, Mangalam Gautam prabhu…”</em></p>
-  <p>With the auspicious mangal of the Tirthankaras, welcome to the <strong>Jainism Terapanth Spiritual Collection</strong>.</p>
-  <p>This collection is a single, lovingly curated digital home for the wisdom of Jain Shwetambar Terapanth — one of the most disciplined and service-oriented traditions within Jainism. Founded in 1760 by Acharya Shri Bhikshu Swami and carried forward by nine successive Acharyas to the present Acharya Shri Mahashraman Ji, Terapanth stands on three timeless pillars: <strong>Non-violence (Ahimsa)</strong>, <strong>Many-sided truth (Anekantvad)</strong>, and <strong>Non-possession (Aparigraha)</strong>.</p>
-  <p>Explore the section scripts below, then open any section to browse its curated videos. The collection includes daily discourses, the Bhaktamar Stotra, Pratikraman, the Navkar Mantra, and animated stories that carry Jain values to children. Video links open on YouTube where needed.</p>
-</section>
-<section class="browse-intro" id="section-scripts"><p class="kicker">Section-by-section script</p><h2>Choose a section to explore</h2><p>Each section preview includes its narration line. Select <strong>Browse section</strong> to open its collection and video links.</p></section>
-<section class="collection-grid script-grid" aria-label="Section scripts and collections">
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">01</span><h3>Acharya Mahashraman <small>20 videos</small></h3><p>Acharya Shri Mahashraman Ji, the 11th spiritual head of Terapanth Dharm Sangh, walks thousands of kilometres each year on vihar and delivers daily pravachan from JVB Ladnun. This section gathers his principal discourses — on swadhyay, sanlineeta tap, anushasan, seva and the nature of karma — alongside the grand Varihad Mangal Path.</p><blockquote>“The living voice of the sangh — discipline made audible.”</blockquote><a class="script-browse" href="acharya-mahashraman.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">02</span><h3>Acharya Mahapragya <small>16 videos</small></h3><p>The 10th Acharya (1920–2010) reinvented Preksha Meditation, founded Jain Vishwa Bharati and wrote over three hundred books. His discourses here — Uljhan Ka Samadhan, Jivan Pavitra Bane, Buddhi Ki Prapti, and his Amritvani — remain timeless guides to inner science.</p><blockquote>“A philosopher-saint who taught that peace is a skill, and inner light a science.”</blockquote><a class="script-browse" href="acharya-mahapragya.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">03</span><h3>Acharya Tulsi <small>16 videos</small></h3><p>The 9th Acharya (1914–1997), honoured as Dharma Samrat, launched the Anuvrat Movement for moral awakening and created the Saman order for women and men in monastic service. Documentaries, 3D animated life-stories and devotional songs sung in his own voice fill this section.</p><blockquote>“A reformer who carried ancient discipline into the modern century.”</blockquote><a class="script-browse" href="acharya-tulsi.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">04</span><h3>Bhaktamar Stotra <small>20 videos · 2 featured</small></h3><p>Acharya Manatung Suri’s 48 Sanskrit verses in praise of Bhagwan Adinath are the most beloved hymn in Jainism. Two renditions are specially featured: the timeless full audio by <strong>Anuradha Paudwal</strong>, and <strong>Bhaktamar Stotra with lyrics by Acharya Shri Mahashraman</strong>. Around them stand eighteen more renditions — fast versions for daily listening, lyrical versions for learning, and classical renderings.</p><blockquote>“Forty-eight verses, each a jewel — chanted to dissolve obstacles and fill the heart with devotion.”</blockquote><a class="script-browse" href="bhaktamar-stotra.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">05</span><h3>Pratikraman <small>1 video, as specified</small></h3><p>Pratikraman — literally “to return” — is the ritual of looking back at one’s faults with repentance and seeking forgiveness. This section deliberately holds a single, precisely chosen recitation: the <strong>Devasik Naveen Pratikraman recited by Samani Malay Pragya</strong> of JVB Houston.</p><blockquote>“One video, chosen with care — the daily mirror of the soul.”</blockquote><a class="script-browse" href="pratikraman.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">06</span><h3>Short Stories on Jainism <small>19 videos</small></h3><p>For children and the young at heart: the birth and childhood of Bhagwan Mahavir, stories of the elephant’s kindness, the power of the Navkar Mantra, humility, honesty and karma — all in gentle animation.</p><blockquote>“Seeds of Ahimsa, planted through story.”</blockquote><a class="script-browse" href="jain-stories.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">07</span><h3>Acharya Bhikshu — Founder of Terapanth <small>17 videos</small></h3><p>Swami Bhikhanji walked out of the Sthanakvasi order on a point of principle and founded Terapanth at Sirohi in 1760, establishing the unique one-Acharya tradition — Ekacharya, Ekvidhi, Ekvidhan. His life story, the Bhikshu Ashtak, and generations of devotional songs honour him here.</p><blockquote>“One saint, one discipline, one sangh — the origin story.”</blockquote><a class="script-browse" href="acharya-bhikshu.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">08</span><h3>Dialogue with Monk <small>Featured playlist</small></h3><p>A series where seekers ask monks of the tradition honest questions — about life, karma, meditation, relationships — and receive simple, practical answers. The entire official playlist is embedded and playable from within the section page.</p><blockquote>“When the young ask, and the tradition answers.”</blockquote><a class="script-browse" href="dialogue-with-monk.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">09</span><h3>Jain Sadhana &amp; Rituals <small>19 videos · 1 featured</small></h3><p>The daily practice kit of a Jain household: Devasik, Pakshik, Ratrik and Samvatsari Pratikraman, Arhat Vandana and the sacred sutras with correct pronunciation. The featured video is the official <strong>Terapanth Pratikraman (Pakshik)</strong> by the Terapanth channel.</p><blockquote>“Ritual as rhythm — the heartbeat of every Jain day.”</blockquote><a class="script-browse" href="jain-sadhana.html">Browse section <span>→</span></a></div></article>
-  <article class="script-card"><div class="script-card-copy"><span class="script-number">10</span><h3>Navkar Mantra &amp; Sacred Chants <small>20 videos</small></h3><p>The Namokar Mahamantra salutes five supreme beings — Arihant, Siddha, Acharya, Upadhyay and all Sadhus — making it the most universal prayer in Jainism. Here are 108-jaap renditions by CA Anjali Jain and Thavva Thhui Mangalam, voices of Lata Mangeshkar, Anuradha Paudwal, Palak Muchhal and Neeti Mohan, a twelve-hour non-stop chant, and a children’s morning version.</p><blockquote>“Sixty-eight letters that carry the entire path.”</blockquote><a class="script-browse" href="navkar-mantra.html">Browse section <span>→</span></a></div></article>
-</section>
-<section class="closing"><p class="kicker">Closing lines · Michhami Dukkadam</p><blockquote>“If I have caused hurt in thought, word or deed, I seek forgiveness.”</blockquote><p>Then offer the universal wish:</p><strong>Jai Jinendra</strong></section>
+<h1>🙏 Narration &amp; Content Script</h1>
+<p class="meta">Jainism — Terapanth Spiritual Collection<br>10 sections • 148 embedded video players • Curated from official Terapanth sources<br>Created by <strong>Saroj Devi Chandalia</strong> • November 2026</p>
+
+<h2>Opening Narration</h2>
+<p class="quote">"મંગલમ ભગવતા વિરાજમાનં… Mangalam Bhagwan veero, Mangalam Gautam prabhu…" — with the auspicious mangal of the Tirthankaras, welcome to the <strong>Jainism Terapanth Spiritual Collection</strong>.</p>
+<p>This collection is a single, lovingly curated digital home for the wisdom of Jain Shwetambar Terapanth — one of the most disciplined and service-oriented traditions within Jainism. Founded in 1760 by Acharya Shri Bhikshu Swami and carried forward by nine successive Acharyas to the present Acharya Shri Mahashraman Ji, Terapanth stands on three timeless pillars: <strong>Non-violence (Ahimsa)</strong>, <strong>Many-sided truth (Anekantvad)</strong>, and <strong>Non-possession (Aparigraha)</strong>.</p>
+<p>Inside one HTML page you will find ten sections and one hundred and forty-eight videos — daily discourses, the soul-stirring Bhaktamar Stotra, the cleansing ritual of Pratikraman, the sacred Navkar Mantra, and gentle animated stories that carry Jain values to children. Every video is embedded, so you can watch each one right where you are, and every entry also carries a direct link to YouTube as a fallback.</p>
+
+<h2>How to Use the Collection</h2>
+<ul>
+<li>Open <strong>jainism-terapanth-collection.html</strong> in any browser. The sticky top navigation jumps you to any of the ten sections.</li>
+<li>Each section opens with a <strong>cover tile image</strong> and a short description of the saint or the theme, followed by a grid of embedded players. Press play on any card — no need to leave the page.</li>
+<li>Videos marked with a <strong>star (★)</strong> are the specially selected "must-watch" renditions, placed exactly where they were intended.</li>
+<li>If a video refuses to play inside the page (some channels restrict embedding), click the <strong>"Open on YouTube"</strong> link on that card.</li>
+<li>Open <strong>tiles.html</strong> to view the ten section cover images in a gallery — every image is embedded inside the file itself, so the page works anywhere on its own.</li>
+<li>On mobile, the pages reflow automatically; the collection is fully responsive.</li>
+</ul>
+
+<h2>Section-by-Section Script</h2>
+<ul class="index">
+<li><a href="section-01.html"><span>1. Acharya Mahashraman</span><span class="count">20 videos</span></a></li>
+<li><a href="section-02.html"><span>2. Acharya Mahapragya</span><span class="count">16 videos</span></a></li>
+<li><a href="section-03.html"><span>3. Acharya Tulsi</span><span class="count">16 videos</span></a></li>
+<li><a href="section-04.html"><span>4. Bhaktamar Stotra</span><span class="count">20 videos, 2 featured</span></a></li>
+<li><a href="section-05.html"><span>5. Pratikraman</span><span class="count">1 video, as specified</span></a></li>
+<li><a href="section-06.html"><span>6. Short Stories on Jainism</span><span class="count">19 videos</span></a></li>
+<li><a href="section-07.html"><span>7. Acharya Bhikshu, Founder of Terapanth</span><span class="count">17 videos</span></a></li>
+<li><a href="section-08.html"><span>8. Dialogue with Monk</span><span class="count">featured playlist</span></a></li>
+<li><a href="section-09.html"><span>9. Jain Sadhana &amp; Rituals</span><span class="count">19 videos, 1 featured</span></a></li>
+<li><a href="section-10.html"><span>10. Navkar Mantra &amp; Sacred Chants</span><span class="count">20 videos</span></a></li>
+</ul>
+<p><a class="btn" href="section-01.html">Start with Section 1</a></p>
 </main>
-<footer><p>🙏 <strong>Created by Saroj Devi Chandalia</strong> — a devotional compilation offered with love to every seeker.</p><p>Videos remain the property of their respective YouTube channels. This collection curates publicly available links.</p><p>Jainism Terapanth Spiritual Collection · November 2026</p></footer>
-<script src="app.js"></script>
+<footer>Videos remain the property of their respective YouTube channels. Created by Saroj Devi Chandalia · November 2026</footer>
 </body>
 </html>
