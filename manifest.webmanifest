@@ -1,0 +1,16 @@
+{
+  "id": "./mobile-app.html",
+  "name": "Jainism — Terapanth Spiritual Collection",
+  "short_name": "Terapanth",
+  "description": "Jain Shwetambar Terapanth wisdom curated by Saroj Devi Chandalia.",
+  "lang": "en",
+  "start_url": "./mobile-app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF7EE",
+  "theme_color": "#4A148C",
+  "icons": [
+    {"src":"./pwa-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
